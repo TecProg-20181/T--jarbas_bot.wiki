@@ -7,7 +7,7 @@
 
 A branch *master* é a branch de produção, onde fica a versão mais estável do projeto. Novas funcionalidades devem ser adicionadas a *master* por meio de *pull request*.
 
-As branchs de desenvolvimento de tarefas serão criadas com a nomenclatura padrão `nome_da_tarefa/o_que_esta_sendo_feito`. Por exemplo, para criação da branch de tafera **Refatorar código do método verificar nome**, o nome será: `refatorar_código/verificar_nome`.
+As branchs de desenvolvimento de tarefas serão criadas com a nomenclatura padrão `nome_da_tarefa/o_que_esta_sendo_feito`. Por exemplo, para criação da branch de tafera **Refatorar código**, o nome será: `refatoracao_de_codigo`.
 
 
 ### Política de Merges e Pull Requests
